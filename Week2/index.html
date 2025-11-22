@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/images/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Plan Declaration</title>
+
+  </head>
+
+  <body>
+    <h1>Study Plan Declaration</h1>
+
+    <p>Logged in as: <b id="username"></b></p>
+    <button id="logoutBtn">Sign Out</button>
+
+    <hr />
+
+    <!-- STEP 6: Declaration Status -->
+    <h3 id="status">Checking status...</h3>
+
+    <!-- STEP 6: Declare Section -->
+    <label>Select Study Plan:</label><br />
+    <select id="planDropdown" disabled></select>
+
+    <br /><br />
+    <button id="declareBtn" disabled>Declare</button>
+
+    <!-- STEP 7: Cancel button (ซ่อนไว้ก่อน) -->
+    <button id="cancelBtn" style="display:none; margin-left:10px;">
+      Cancel Declared Plan
+    </button>
+
+    <!-- Dialog -->
+    <dialog id="dialog">
+      <p id="dialogMsg"></p>
+      <br />
+      <button id="dialogCloseBtn">OK</button>
+    </dialog>
+    <script type="module" src="./self_practice-w2"></script>
+    <script type="module" src="../Week3/self-practice-w3.js"></script>
+  </body>
+</html>
